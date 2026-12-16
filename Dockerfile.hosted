@@ -3,7 +3,7 @@
 # The FROM line below sets the Keycloak server version. Move it together with
 # KEYCLOAK_VERSION in ol-infrastructure (src/bridge/lib/versions.py), which
 # picks the CAS and SCIM plugin jars for the build.
-FROM quay.io/keycloak/keycloak:26.8@sha256:8671e6d0c04be1cbad611282a4f01180c548af08a2b028686b00245e90c24406
+FROM quay.io/keycloak/keycloak:26.8@sha256:d4b6ba7b426d96b94d4b47d631d6eaa435c86a4857785491522aec92c51bc222
 
 # COPY ol-keycloak/ol-spi/ /opt/keycloak/providers/
 COPY plugins/*.jar /opt/keycloak/providers/
