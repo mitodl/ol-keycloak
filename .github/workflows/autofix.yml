@@ -31,7 +31,7 @@ jobs:
       - uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2 # v3.1.2
         with:
           install-only: true # also restores and saves the prek hook cache
-          prek-version: "v0.6.1"
+          prek-version: "v0.6.2"
       # ADAPT: toolchains for local hooks go here, installed from lockfiles or exact pins.
       # See the playbook's "Toolchains" section (Node, packer, the project environment).
       - name: Tree is clean before hooks run
